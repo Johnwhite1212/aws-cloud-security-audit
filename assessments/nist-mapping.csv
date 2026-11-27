@@ -1,0 +1,22 @@
+﻿Mapping ID,Related Finding ID,Related Control ID,NIST CSF Function,NIST CSF Category,NIST CSF Outcome,Mapping Rationale
+MAP-001,FND-001,CTRL-004,Protect,PR.AA,Identities and credentials are managed and protected,Root account MFA protects privileged account authentication
+MAP-002,FND-002,CTRL-010,Protect,PR.AA,Identities and credentials are managed and protected,Privileged IAM MFA reduces unauthorized identity access
+MAP-003,FND-003,CTRL-011,Protect,PR.AA,Identities and credentials are managed and protected,Unused credentials should be disabled and managed
+MAP-004,FND-004,CTRL-013,Protect,PR.AA,Identities and credentials are managed and protected,Restricting administrative permissions reduces excessive access
+MAP-005,FND-005,CTRL-014,Protect,PR.AA,Identities and credentials are managed and protected,Least privilege supports controlled access to organizational resources
+MAP-006,FND-006,CTRL-017,Protect,PR.DS,Data are managed consistent with the organization's risk strategy,Log integrity protections help preserve security audit records
+MAP-007,FND-007,CTRL-018,Protect,PR.DS,Data are managed consistent with the organization's risk strategy,Restricting log storage access protects sensitive audit information
+MAP-008,FND-008,CTRL-020,Detect,DE.CM,Assets are monitored to find anomalies and indicators of potentially adverse events,Security event monitoring supports detection of suspicious activity
+MAP-009,FND-009,CTRL-022,Detect,DE.CM,Assets are monitored to find anomalies and indicators of potentially adverse events,Monitoring suspicious sign-ins supports detection of unauthorized access
+MAP-010,FND-010,CTRL-026,Protect,PR.DS,Data are managed consistent with the organization's risk strategy,Preventing public storage exposure protects confidential information
+MAP-011,FND-011,CTRL-029,Protect,PR.AA,Identities and credentials are managed and protected,Restricting storage permissions limits unauthorized data access
+MAP-012,FND-012,CTRL-030,Detect,DE.CM,Assets are monitored to find anomalies and indicators of potentially adverse events,Storage access logging supports visibility into data access activity
+MAP-013,FND-013,CTRL-031,Protect,PR.IR,Networks and environments are protected from unauthorized logical access and usage,Restricting administrative network access reduces unauthorized connectivity
+MAP-014,FND-014,CTRL-032,Protect,PR.IR,Networks and environments are protected from unauthorized logical access and usage,Removing unnecessary inbound rules reduces network exposure
+MAP-015,FND-015,CTRL-034,Protect,PR.IR,Networks and environments are protected from unauthorized logical access and usage,Network segmentation limits unnecessary communication between components
+MAP-016,FND-016,CTRL-035,Respond,RS.MA,Incident response is managed,Documented incident response procedures support coordinated incident management
+MAP-017,FND-017,CTRL-037,Identify,ID.RA,The cybersecurity risk to the organization, assets, and individuals is understood,Recurring vulnerability reviews support identification of cybersecurity risks
+MAP-018,FND-018,CTRL-038,Respond,RS.CO,Response activities are coordinated with internal and external stakeholders,Escalation procedures support coordinated communication during incidents
+MAP-019,FND-019,CTRL-040,Protect,PR.DS,Data are managed consistent with the organization's risk strategy,Restricted backup access protects recovery data from unauthorized modification
+MAP-020,FND-020,CTRL-041,Recover,RC.RP,Restoration activities are performed to ensure operational availability of systems and services,Recovery testing supports restoration readiness
+

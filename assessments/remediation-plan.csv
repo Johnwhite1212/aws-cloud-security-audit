@@ -1,0 +1,22 @@
+﻿Remediation ID,Related Finding ID,Related Risk ID,Remediation Action,Priority,Responsible Team,Target Completion Days,Implementation Status,Validation Method,Validation Status
+REM-001,FND-001,R-001,Enable MFA on the AWS root account and verify successful authentication enforcement,Critical,Cloud Security Team,7,Planned - Not Implemented,Review root account MFA configuration,Pending
+REM-002,FND-002,R-002,Enforce MFA for all privileged IAM users and roles,Critical,IAM Team,7,Planned - Not Implemented,Review privileged identity MFA coverage,Pending
+REM-003,FND-003,R-003,Disable unused IAM credentials and implement recurring credential reviews,High,IAM Team,14,Planned - Not Implemented,Review IAM credential inventory,Pending
+REM-004,FND-004,R-004,Remove excessive administrative permissions and implement restricted IAM policies,Critical,IAM Team,14,Planned - Not Implemented,Review IAM policies and permission boundaries,Pending
+REM-005,FND-005,R-005,Implement least privilege access and establish periodic permission reviews,High,IAM Team,30,Planned - Not Implemented,Review IAM access against documented business requirements,Pending
+REM-006,FND-006,R-006,Enable CloudTrail log file validation and document integrity review procedures,High,Cloud Security Team,14,Planned - Not Implemented,Inspect CloudTrail log file validation configuration,Pending
+REM-007,FND-007,R-007,Restrict CloudTrail log storage permissions and strengthen log protection,Critical,Cloud Security Team,7,Planned - Not Implemented,Review S3 log bucket policies and access restrictions,Pending
+REM-008,FND-008,R-008,Configure security event monitoring and alerting for required AWS activity,High,Security Operations,30,Planned - Not Implemented,Review monitoring rules and alert coverage,Pending
+REM-009,FND-009,R-009,Configure suspicious console sign-in monitoring and alerting,High,Security Operations,14,Planned - Not Implemented,Review sign-in monitoring and alert configuration,Pending
+REM-010,FND-010,R-010,Block unauthorized S3 public access and review bucket policies,Critical,Cloud Security Team,7,Planned - Not Implemented,Inspect S3 Block Public Access settings and bucket policies,Pending
+REM-011,FND-011,R-011,Restrict S3 bucket permissions using least privilege access policies,High,Cloud Security Team,14,Planned - Not Implemented,Review S3 bucket policies and permissions,Pending
+REM-012,FND-012,R-012,Enable appropriate S3 access logging and establish log review procedures,Moderate,Cloud Operations,30,Planned - Not Implemented,Review S3 logging configuration and generated logs,Pending
+REM-013,FND-013,R-013,Restrict administrative network access to approved trusted sources,Critical,Cloud Network Team,7,Planned - Not Implemented,Review EC2 security group administrative port rules,Pending
+REM-014,FND-014,R-014,Remove unnecessary inbound security group rules,High,Cloud Network Team,14,Planned - Not Implemented,Review inbound security group rules against approved requirements,Pending
+REM-015,FND-015,R-015,Implement network segmentation and restrict communication between infrastructure components,High,Cloud Network Team,30,Planned - Not Implemented,Review VPC architecture and network access controls,Pending
+REM-016,FND-016,R-016,Develop and approve a cloud incident response plan,High,Security Operations,30,Planned - Not Implemented,Review approved incident response documentation,Pending
+REM-017,FND-017,R-017,Establish vulnerability review schedules and remediation tracking requirements,Moderate,Security Operations,45,Planned - Not Implemented,Review vulnerability management procedures and tracking records,Pending
+REM-018,FND-018,R-018,Document incident severity criteria and security escalation procedures,High,Security Operations,30,Planned - Not Implemented,Review incident escalation documentation,Pending
+REM-019,FND-019,R-019,Restrict backup management permissions and strengthen backup protection,Critical,Cloud Operations,14,Planned - Not Implemented,Review AWS Backup access permissions,Pending
+REM-020,FND-020,R-020,Establish documented recovery testing procedures and retain test results,High,Business Continuity Team,45,Planned - Not Implemented,Review recovery test plans and validation records,Pending
+

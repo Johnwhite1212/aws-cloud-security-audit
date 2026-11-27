@@ -1,0 +1,43 @@
+﻿Evidence ID,Related Control ID,Evidence Type,Evidence Description,Evidence Source,Evidence Status,Collection Date,Validation Notes
+EV-001,CTRL-001,Account Configuration,Simulated account security contact configuration,Account Management,Simulated - Not Collected,2026-11-27,Scenario indicates security contact information is incomplete
+EV-002,CTRL-002,Account Configuration,Simulated registered security contact information,Account Management,Simulated - Not Collected,2026-11-27,Scenario indicates security contact information is registered
+EV-003,CTRL-003,Account Configuration,Simulated security contact accuracy review,Account Management,Simulated - Not Collected,2026-11-27,Scenario indicates contact information requires updates
+EV-004,CTRL-004,IAM Configuration,Simulated root account MFA configuration,IAM Console,Simulated - Not Collected,2026-11-27,Scenario indicates root account MFA is disabled
+EV-005,CTRL-005,IAM Configuration,Simulated root account access key inventory,IAM Console,Simulated - Not Collected,2026-11-27,Scenario indicates no root access keys are present
+EV-006,CTRL-006,IAM Configuration,Simulated root account hardware MFA configuration,IAM Console,Simulated - Not Collected,2026-11-27,Scenario indicates hardware MFA is not configured
+EV-007,CTRL-007,IAM Configuration,Simulated IAM password policy settings,IAM Console,Simulated - Not Collected,2026-11-27,Scenario indicates password policy requirements are partially implemented
+EV-008,CTRL-008,IAM Configuration,Simulated IAM password lifecycle configuration,IAM Console,Simulated - Not Collected,2026-11-27,Scenario indicates password lifecycle requirements are not met
+EV-009,CTRL-009,IAM Configuration,Simulated password reuse restriction settings,IAM Console,Simulated - Not Collected,2026-11-27,Scenario indicates password reuse restrictions are configured
+EV-010,CTRL-010,IAM Configuration,Simulated privileged user MFA inventory,IAM Credential Report,Simulated - Not Collected,2026-11-27,Scenario indicates MFA coverage is incomplete for privileged users
+EV-011,CTRL-011,IAM Credential Report,Simulated unused IAM credential inventory,IAM Credential Report,Simulated - Not Collected,2026-11-27,Scenario indicates unused credentials remain active
+EV-012,CTRL-012,IAM Credential Report,Simulated access key age and rotation review,IAM Credential Report,Simulated - Not Collected,2026-11-27,Scenario identifies access keys requiring review
+EV-013,CTRL-013,IAM Policy Review,Simulated administrative IAM policy review,IAM Policy Inventory,Simulated - Not Collected,2026-11-27,Scenario identifies excessive administrative permissions
+EV-014,CTRL-014,IAM Policy Review,Simulated least privilege permissions assessment,IAM Policy Inventory,Simulated - Not Collected,2026-11-27,Scenario identifies permissions exceeding business requirements
+EV-015,CTRL-015,Access Review,Simulated IAM access review documentation,IAM Governance Records,Simulated - Not Collected,2026-11-27,Scenario indicates periodic access review documentation is incomplete
+EV-016,CTRL-016,Logging Configuration,Simulated CloudTrail account logging configuration,CloudTrail Console,Simulated - Not Collected,2026-11-27,Scenario indicates CloudTrail is enabled
+EV-017,CTRL-017,Logging Configuration,Simulated CloudTrail log file validation setting,CloudTrail Console,Simulated - Not Collected,2026-11-27,Scenario indicates log file validation is disabled
+EV-018,CTRL-018,Storage Permissions,Simulated CloudTrail log storage permissions,S3 Bucket Policy,Simulated - Not Collected,2026-11-27,Scenario indicates log storage permissions are insufficiently restricted
+EV-019,CTRL-019,Logging Configuration,Simulated CloudTrail log retention settings,CloudTrail Configuration,Simulated - Not Collected,2026-11-27,Scenario indicates retention requirements are partially implemented
+EV-020,CTRL-020,Monitoring Configuration,Simulated security event monitoring rules,CloudWatch Configuration,Simulated - Not Collected,2026-11-27,Scenario indicates monitoring coverage is incomplete
+EV-021,CTRL-021,Monitoring Configuration,Simulated CloudWatch monitoring and alert configuration,CloudWatch Configuration,Simulated - Not Collected,2026-11-27,Scenario indicates selected security events lack alerts
+EV-022,CTRL-022,Monitoring Configuration,Simulated console sign-in monitoring configuration,CloudWatch Configuration,Simulated - Not Collected,2026-11-27,Scenario indicates suspicious sign-in alerts are missing
+EV-023,CTRL-023,Monitoring Configuration,Simulated IAM policy change monitoring configuration,CloudWatch Configuration,Simulated - Not Collected,2026-11-27,Scenario indicates IAM policy change alerts are incomplete
+EV-024,CTRL-024,Monitoring Configuration,Simulated CloudTrail configuration change monitoring,CloudWatch Configuration,Simulated - Not Collected,2026-11-27,Scenario indicates CloudTrail change alerts are missing
+EV-025,CTRL-025,Monitoring Configuration,Simulated security group change monitoring rules,CloudWatch Configuration,Simulated - Not Collected,2026-11-27,Scenario indicates security group change monitoring is partially configured
+EV-026,CTRL-026,S3 Configuration,Simulated S3 public access configuration review,S3 Console,Simulated - Not Collected,2026-11-27,Scenario indicates a designated bucket permits public access
+EV-027,CTRL-027,S3 Configuration,Simulated S3 encryption configuration review,S3 Console,Simulated - Not Collected,2026-11-27,Scenario indicates designated buckets have encryption enabled
+EV-028,CTRL-028,S3 Access Review,Simulated S3 bucket access review records,S3 Access Inventory,Simulated - Not Collected,2026-11-27,Scenario indicates access review documentation is incomplete
+EV-029,CTRL-029,S3 Bucket Policy,Simulated S3 bucket policy permissions review,S3 Bucket Policy,Simulated - Not Collected,2026-11-27,Scenario identifies excessive bucket permissions
+EV-030,CTRL-030,S3 Logging,Simulated S3 access logging configuration,S3 Console,Simulated - Not Collected,2026-11-27,Scenario indicates access logging is not configured for a designated bucket
+EV-031,CTRL-031,Network Configuration,Simulated security group administrative port review,EC2 Security Groups,Simulated - Not Collected,2026-11-27,Scenario indicates unrestricted administrative access
+EV-032,CTRL-032,Network Configuration,Simulated inbound security group rules review,EC2 Security Groups,Simulated - Not Collected,2026-11-27,Scenario identifies unnecessary inbound access
+EV-033,CTRL-033,Network Review,Simulated network access review documentation,Network Governance Records,Simulated - Not Collected,2026-11-27,Scenario indicates network access reviews are incompletely documented
+EV-034,CTRL-034,Architecture Review,Simulated VPC network segmentation assessment,Architecture Documentation,Simulated - Not Collected,2026-11-27,Scenario indicates limited network segmentation
+EV-035,CTRL-035,Policy Documentation,Simulated cloud incident response procedure review,Security Policies,Simulated - Not Collected,2026-11-27,Scenario indicates an approved cloud incident response procedure is missing
+EV-036,CTRL-036,Process Documentation,Simulated security findings tracking procedure,Security Governance Records,Simulated - Not Collected,2026-11-27,Scenario indicates findings are assigned and tracked
+EV-037,CTRL-037,Policy Documentation,Simulated vulnerability management procedure review,Security Policies,Simulated - Not Collected,2026-11-27,Scenario indicates vulnerability review intervals are not defined
+EV-038,CTRL-038,Process Documentation,Simulated security incident escalation procedure review,Incident Response Documentation,Simulated - Not Collected,2026-11-27,Scenario indicates escalation requirements are undocumented
+EV-039,CTRL-039,Backup Configuration,Simulated AWS Backup coverage inventory,AWS Backup Console,Simulated - Not Collected,2026-11-27,Scenario indicates backup coverage is incomplete
+EV-040,CTRL-040,Backup Configuration,Simulated backup access permission review,AWS Backup Configuration,Simulated - Not Collected,2026-11-27,Scenario indicates backup access permissions are insufficiently restricted
+EV-041,CTRL-041,Recovery Documentation,Simulated recovery procedure and testing review,Business Continuity Records,Simulated - Not Collected,2026-11-27,Scenario indicates recovery testing has not been documented
+

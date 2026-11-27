@@ -1,0 +1,28 @@
+# AWS credentials and local configuration
+.aws/
+.aws-sam/
+credentials
+*.pem
+*.key
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+secrets/
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+terraform.tfvars
+*.auto.tfvars
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editor files
+.vscode/
